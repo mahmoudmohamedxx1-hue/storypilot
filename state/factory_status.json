@@ -12,8 +12,8 @@
   "current": {
     "title": "أرقام الحلم: خطة FIRE حقيقية",
     "source": "ai-invented",
-    "started_at": "2026-11-29T09:18:11Z",
-    "elapsed_sec": 577
+    "started_at": "2026-11-29T09:29:25Z",
+    "elapsed_sec": 413
   },
   "queue": {
     "pending": 0,
@@ -36,6 +36,13 @@
       "ok": false,
       "error": "built-in renderer failed: rc=0 ffprobe failed: [Errno 2] No such file or directory: 'ffprobe' :: frame_index: 100%|█████████▉| 3716/3723 [04:35<00:00, 20.45it/s",
       "at": "2026-11-29T09:16:36Z"
+    },
+    {
+      "title": "أرقام الحلم: خطة FIRE حقيقية",
+      "source": "ai-invented",
+      "ok": false,
+      "error": "built-in renderer failed: rc=0 ffprobe failed: [Errno 2] No such file or directory: 'ffprobe' :: frame_index: 100%|█████████▉| 3715/3723 [04:33<00:00, 21.67it/s",
+      "at": "2026-11-29T09:27:49Z"
     }
   ],
   "drive": {
@@ -47,5 +54,5 @@
     "last_error": null,
     "interval_sec": 3600
   },
-  "updated_at": "2026-11-29T09:27:48Z"
+  "updated_at": "2026-11-29T09:36:18Z"
 }
