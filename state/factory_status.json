@@ -12,8 +12,8 @@
   "current": {
     "title": "أرقام الحلم: خطة FIRE حقيقية",
     "source": "ai-invented",
-    "started_at": "2026-11-29T12:50:18Z",
-    "elapsed_sec": 421
+    "started_at": "2026-11-29T12:57:44Z",
+    "elapsed_sec": 425
   },
   "queue": {
     "pending": 0,
@@ -23,13 +23,6 @@
   "videos_total": 400,
   "ai_invented_total": 0,
   "recent": [
-    {
-      "title": "أرقام الحلم: خطة FIRE حقيقية",
-      "source": "ai-invented",
-      "ok": false,
-      "error": "built-in renderer failed: rc=0 ffprobe failed: [Errno 2] No such file or directory: 'ffprobe' :: frame_index: 100%|█████████▉| 3717/3723 [04:32<00:00, 19.96it/s",
-      "at": "2026-11-29T11:42:39Z"
-    },
     {
       "title": "أرقام الحلم: خطة FIRE حقيقية",
       "source": "ai-invented",
@@ -92,6 +85,13 @@
       "ok": false,
       "error": "built-in renderer failed: rc=0 ffprobe failed: [Errno 2] No such file or directory: 'ffprobe' :: frame_index: 100%|█████████▉| 3717/3723 [04:37<00:00, 19.36it/s",
       "at": "2026-11-29T12:50:11Z"
+    },
+    {
+      "title": "أرقام الحلم: خطة FIRE حقيقية",
+      "source": "ai-invented",
+      "ok": false,
+      "error": "built-in renderer failed: rc=0 ffprobe failed: [Errno 2] No such file or directory: 'ffprobe' :: frame_index: 100%|█████████▉| 3717/3723 [04:33<00:00, 21.01it/s",
+      "at": "2026-11-29T12:57:38Z"
     }
   ],
   "drive": {
@@ -103,5 +103,5 @@
     "last_error": null,
     "interval_sec": 3600
   },
-  "updated_at": "2026-11-29T12:57:19Z"
+  "updated_at": "2026-11-29T13:04:49Z"
 }
