@@ -3,17 +3,17 @@
   "mode": "continuous",
   "should_continue": true,
   "run": {
-    "started_at": "2026-11-26T21:18:23Z",
-    "deadline_at": "2026-11-27T02:18:23Z",
+    "started_at": "2026-11-29T08:54:48Z",
+    "deadline_at": "2026-11-29T13:54:48Z",
     "budget_min": 300.0,
     "mode": "continuous",
     "infinite_stories": true
   },
   "current": {
-    "title": "الرقم السحري للتقاعد المبكر: قصة FIRE الحقيقية",
+    "title": "أرقام الحلم: خطة FIRE حقيقية",
     "source": "ai-invented",
-    "started_at": "2026-11-26T21:20:52Z",
-    "elapsed_sec": 151
+    "started_at": "2026-11-29T08:56:39Z",
+    "elapsed_sec": 549
   },
   "queue": {
     "pending": 0,
@@ -32,5 +32,5 @@
     "last_error": null,
     "interval_sec": 3600
   },
-  "updated_at": "2026-11-26T21:23:23Z"
+  "updated_at": "2026-11-29T09:05:48Z"
 }
